@@ -1,0 +1,12 @@
+results/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.log
+.DS_Store
+Thumbs.db
